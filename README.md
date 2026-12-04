@@ -20,5 +20,6 @@
 - Semester 1 lab projects and building daily problem-solving habits
 
 ## Connect With Me
-- LinkedIn : https://www.linkedin.com/in/sanjeev-yadav-placeholder
+- LinkedIn : https://www.linkedin.com/in/sanjeevv17/
+- Portfolio : https://sanjeevv17.github.io/developer-portfolio
 - Email : sanpc4321@gmail.com
