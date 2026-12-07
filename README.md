@@ -19,6 +19,11 @@
 ## Currently Working On
 - Semester 1 lab projects and building daily problem-solving habits
 
+## Coding Profiles
+- HackerRank : https://www.hackerrank.com/profile/sanjeevv17
+- LeetCode : https://leetcode.com/u/sanjeevv17/
+- freeCodeCamp : https://www.freecodecamp.org/fcc-144dbac8-5ae1-40b9-8a5c-861e5a444bc7
+
 ## Connect With Me
 - LinkedIn : https://www.linkedin.com/in/sanjeevv17/
 - Portfolio : https://sanjeevv17.github.io/developer-portfolio
